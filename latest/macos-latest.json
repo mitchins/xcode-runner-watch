@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "observed_at": "2026-11-12T04:33:03Z",
+  "observed_at": "2026-12-11T02:27:21Z",
   "runner_label": "macos-latest",
   "sdks": {
     "iphoneos": "26.5",
@@ -3599,9 +3599,9 @@
     }
   },
   "system": {
-    "build_version": "25G332",
+    "build_version": "25G342",
     "product_name": "macOS",
-    "product_version": "26.7.2",
+    "product_version": "26.7.3",
     "uname": "Darwin 25.6.0 Darwin Kernel Version 25.6.0: Mon Oct 12 00:39:04 PDT 2026; root:xnu-12377.161.15.701.48~2/RELEASE_ARM64_VMAPPLE arm64"
   },
   "xcode": {
